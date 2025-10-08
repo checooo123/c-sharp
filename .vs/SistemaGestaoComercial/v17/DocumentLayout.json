@@ -1,0 +1,993 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\produtoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\produtoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\clienteapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\clienteapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\movimentacaoestoquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\movimentacaoestoquecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\account\\accessdenied.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\account\\accessdenied.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\libman.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\delete.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\create.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\create.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\index.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\index.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\shared\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\account\\login.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\account\\login.cshtml||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\context\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\sistemagestaocomercial.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\sistemagestaocomercial.data.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\usuario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\movimentacaoestoque.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\funcionario.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\fornecedor.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\weatherforecast.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\sistemagestaocomercial.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\sistemagestaocomercial.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\pedidoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\pedidoapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\movimentacaoestoqueapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\movimentacaoestoqueapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\funcionarioapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\funcionarioapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\controllers\\fornecedorapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\controllers\\fornecedorapicontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\clientecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\fornecedorcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\controllers\\funcionariocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\entities\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.api\\sistemagestaocomercial.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7A662B7C-48E2-48E1-B1CB-618528215295}|SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj|solutionrelative:sistemagestaocomercial.api\\sistemagestaocomercial.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\sistemagestaocomercial.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\sistemagestaocomercial.web.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\sistemagestaocomercial.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\sistemagestaocomercial.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\mappings\\produtomapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\mappings\\produtomapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\mappings\\clientemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\mappings\\clientemapping.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\repositories\\produtorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.data\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E1D8CFD1-6105-464B-AC97-8ECC14D36F38}|SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj|solutionrelative:sistemagestaocomercial.data\\repositories\\clienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\interfaces\\iprodutorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\interfaces\\iclienterepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\details.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.web\\views\\cliente\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7C29BBF2-692C-43B3-A894-382CB4EA4015}|SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj|solutionrelative:sistemagestaocomercial.web\\views\\cliente\\edit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|c:\\users\\labsfiap\\source\\repos\\sistemagestaocomercial\\sistemagestaocomercial.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DA84453C-63D8-4014-AD6E-617DC36DA68D}|SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj|solutionrelative:sistemagestaocomercial.domain\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MovimentacaoEstoqueController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\MovimentacaoEstoqueController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\MovimentacaoEstoqueController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\MovimentacaoEstoqueController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\MovimentacaoEstoqueController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:05:29.517Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAIwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:03:40.477Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Program.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Program.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:17:09.079Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ClienteApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\ClienteApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\ClienteApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\ClienteApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\ClienteApiController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAAwHkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:08:51.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProdutoApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\ProdutoApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\ProdutoApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\ProdutoApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\ProdutoApiController.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwC4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:08:58.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\appsettings.json",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\appsettings.json",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T23:27:06.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\appsettings.Development.json",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\appsettings.Development.json",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T23:48:34.035Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:05:22.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAAAwMsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:05:03.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AccessDenied.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Account\\AccessDenied.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Account\\AccessDenied.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Account\\AccessDenied.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Account\\AccessDenied.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:10:18.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:49:41.594Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "libman.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\libman.json",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\libman.json",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\libman.json",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\libman.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T23:24:18.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:50:30.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:10:29.086Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Index.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Index.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Index.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:10:23.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "_ValidationScriptsPartial.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Shared\\_ValidationScriptsPartial.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAABeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:49:21.618Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAACkAAAAAAAAAAAAAAEUAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:45:10.945Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Shared\\Error.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Shared\\Error.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Shared\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:49:22.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Delete.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Delete.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Delete.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Delete.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Delete.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:10:41.839Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Account\\Login.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Account\\Login.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Account\\Login.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Account\\Login.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswDQAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:10:13.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-07T23:44:55.426Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Program.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Program.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Program.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Program.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwCMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:36:16.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAAEQAAAAAAAAAAAAAwGAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:04:41.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Context\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\Context\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Context\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\Context\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAAwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:13:33.885Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "SistemaGestaoComercial.Data",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\SistemaGestaoComercial.Data.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:23:17.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Usuario.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Usuario.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Usuario.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Usuario.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Usuario.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAQwBoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:32.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "MovimentacaoEstoque.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\MovimentacaoEstoque.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\MovimentacaoEstoque.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\MovimentacaoEstoque.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\MovimentacaoEstoque.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:27.712Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\ItemPedido.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\ItemPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:24.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Pedido.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Pedido.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Pedido.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:20.666Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Funcionario.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Funcionario.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Funcionario.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Funcionario.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Funcionario.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAAwB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:13.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Fornecedor.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Fornecedor.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Fornecedor.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Fornecedor.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Fornecedor.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:17.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Produto.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Produto.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Produto.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Produto.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:09.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Cliente.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\Cliente.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\Cliente.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\Cliente.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:06.07Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WeatherForecast.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\WeatherForecast.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\WeatherForecast.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\WeatherForecast.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\WeatherForecast.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:38:55.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "SistemaGestaoComercial.API.http",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\SistemaGestaoComercial.API.http",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\SistemaGestaoComercial.API.http",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\SistemaGestaoComercial.API.http",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\SistemaGestaoComercial.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-10-07T23:38:53.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "PedidoApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\PedidoApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\PedidoApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\PedidoApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\PedidoApiController.cs",
+              "ViewState": "AgIAAIMAAAAAAAAAAAAAwJEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:09:19.338Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "MovimentacaoEstoqueApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\MovimentacaoEstoqueApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\MovimentacaoEstoqueApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\MovimentacaoEstoqueApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\MovimentacaoEstoqueApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:09:23.995Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "FuncionarioApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\FuncionarioApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\FuncionarioApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\FuncionarioApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\FuncionarioApiController.cs",
+              "ViewState": "AgIAAFIAAAAAAAAAAAAAwIMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:09:04.615Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "FornecedorApiController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\FornecedorApiController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\Controllers\\FornecedorApiController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\Controllers\\FornecedorApiController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\Controllers\\FornecedorApiController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:09:09.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ClienteController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\ClienteController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\ClienteController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\ClienteController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\ClienteController.cs",
+              "ViewState": "AgIAAHUAAAAAAAAAAAAAwJEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:04:55.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "FornecedorController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\FornecedorController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\FornecedorController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\FornecedorController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\FornecedorController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:05:16.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "FuncionarioController.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\FuncionarioController.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Controllers\\FuncionarioController.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Controllers\\FuncionarioController.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Controllers\\FuncionarioController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:05:10.062Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Entities\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Entities\\ApplicationDbContext.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Entities\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADwAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:30:47.245Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAowCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-10-07T23:28:40.172Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\appsettings.json",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\appsettings.json",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-07T23:27:20.704Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "SistemaGestaoComercial.Web",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\SistemaGestaoComercial.Web.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:21:16.897Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "SistemaGestaoComercial.API",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj",
+              "RelativeToolTip": "SistemaGestaoComercial.API\\SistemaGestaoComercial.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:21:41.583Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "SistemaGestaoComercial.Domain",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\SistemaGestaoComercial.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-07T23:22:42.486Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ProdutoMapping.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Mappings\\ProdutoMapping.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\Mappings\\ProdutoMapping.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Mappings\\ProdutoMapping.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\Mappings\\ProdutoMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:13:55.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "ClienteMapping.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Mappings\\ClienteMapping.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\Mappings\\ClienteMapping.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Mappings\\ClienteMapping.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\Mappings\\ClienteMapping.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:13:50.868Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "ProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Repositories\\ProdutoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\Repositories\\ProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Repositories\\ProdutoRepository.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\Repositories\\ProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:13:45.534Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "ClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Repositories\\ClienteRepository.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Data\\Repositories\\ClienteRepository.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Data\\Repositories\\ClienteRepository.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Data\\Repositories\\ClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:13:40.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IProdutoRepository.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Interfaces\\IProdutoRepository.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Interfaces\\IProdutoRepository.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Interfaces\\IProdutoRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:43.872Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IClienteRepository.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Interfaces\\IClienteRepository.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Interfaces\\IClienteRepository.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Interfaces\\IClienteRepository.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Interfaces\\IClienteRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:12:39.212Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "Details.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Details.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Details.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Details.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Details.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:10:37.646Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "Edit.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Edit.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Web\\Views\\Cliente\\Edit.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Web\\Views\\Cliente\\Edit.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Web\\Views\\Cliente\\Edit.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:10:33.886Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Class1.cs",
+              "RelativeDocumentMoniker": "SistemaGestaoComercial.Domain\\Class1.cs",
+              "ToolTip": "C:\\Users\\labsfiap\\source\\repos\\SistemaGestaoComercial\\SistemaGestaoComercial.Domain\\Class1.cs",
+              "RelativeToolTip": "SistemaGestaoComercial.Domain\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-07T23:00:00.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

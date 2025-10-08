@@ -1,0 +1,5 @@
+C:\Users\labsfiap\source\repos\SistemaGestaoComercial\SistemaGestaoComercial.Domain\obj\Debug\net9.0\SistemaGestaoComercial.Domain.csproj.AssemblyReference.cache
+C:\Users\labsfiap\source\repos\SistemaGestaoComercial\SistemaGestaoComercial.Domain\obj\Debug\net9.0\SistemaGestaoComercial.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\labsfiap\source\repos\SistemaGestaoComercial\SistemaGestaoComercial.Domain\obj\Debug\net9.0\SistemaGestaoComercial.Domain.AssemblyInfoInputs.cache
+C:\Users\labsfiap\source\repos\SistemaGestaoComercial\SistemaGestaoComercial.Domain\obj\Debug\net9.0\SistemaGestaoComercial.Domain.AssemblyInfo.cs
+C:\Users\labsfiap\source\repos\SistemaGestaoComercial\SistemaGestaoComercial.Domain\obj\Debug\net9.0\SistemaGestaoComercial.Domain.csproj.CoreCompileInputs.cache
